@@ -3,8 +3,12 @@ title: 'Enforcing XOR (Either/Or) Fields in SurrealDB'
 description: 'Learn how to enforce mutually exclusive fields (XOR) in SurrealDB, ensuring a record has either one field or another, but not both or neither'
 pubDate: 'Aug 17 2025'
 heroImage: '../../assets/horizontal_dinosaur.png'
+featuredUrl: 'https://surrealdb.com/blog/enforcing-xor-eitheror-fields-in-surrealdb'
+featuredOn: 'SurrealDB'
 ---
 # How to enforce XOR (Either/Or) Fields in SurrealDB 
+
+> 🌟 **Featured on SurrealDB:** This article was officially featured and published by SurrealDB on the [official SurrealDB Blog](https://surrealdb.com/blog/enforcing-xor-eitheror-fields-in-surrealdb).
 
 When designing a database schema, you could encounter situations where a record
 should contain one of two possible fields, but not both or neither. For example, a
@@ -141,4 +145,4 @@ itself, so the database becomes the single source of truth.
 
 I hope this helps you understand arc relationships and how to enforce XOR fields
 in SurrealDB. If you want to learn more about SurrealDB, you can check out the official
-documentation [here](https://surrealdb.com/docs/surrealdb).
+documentation [here](https://surrealdb.com/docs/surrealdb), or read the featured version of this post on the [official SurrealDB Blog](https://surrealdb.com/blog/enforcing-xor-eitheror-fields-in-surrealdb).

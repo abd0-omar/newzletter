@@ -45,12 +45,17 @@ const posts = (await getCollection("blog")).sort(
 											class="w-full h-56 md:h-72 object-cover"
 										/>
 									)}
+									{post.data.featuredOn && (
+										<div class="absolute top-3 right-3 badge badge-secondary font-semibold text-xs shadow-md gap-1">
+											★ Featured on {post.data.featuredOn}
+										</div>
+									)}
 								</figure>
 								<div class="card-body">
 									<h2 class="card-title text-2xl">
 										{post.data.title}
 									</h2>
-									<div class="flex items-center gap-2">
+									<div class="flex items-center gap-2 flex-wrap">
 										<div class="badge badge-primary">
 											<FormattedDate
 												date={
@@ -59,6 +64,11 @@ const posts = (await getCollection("blog")).sort(
 												}
 											/>
 										</div>
+										{post.data.featuredOn && (
+											<div class="badge badge-secondary font-semibold gap-1 text-xs">
+												★ Featured on {post.data.featuredOn}
+											</div>
+										)}
 									</div>
 								</div>
 							</a>

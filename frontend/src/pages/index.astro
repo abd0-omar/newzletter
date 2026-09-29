@@ -45,7 +45,7 @@ const TURNSTILE_SITE_KEY = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || "0x4AAAA
 					</p>
 
 					<p class="text-base sm:text-lg text-base-content/85 leading-relaxed">
-						I engineer production-grade backend systems, asynchronous data pipelines, and containerized cloud services. Previously built backend architectures at <strong>espace</strong>, <strong>Beseha</strong>, and <strong>Tawuno</strong>. Core contributor to <strong>Stakpak</strong> (acquired by Vercel).
+						I engineer production-grade backend systems, asynchronous data pipelines, and containerized cloud services. Previously built backend architectures at <strong>espace</strong>, <strong>Beseha</strong>, and <strong>Tawuno</strong>. Core contributor to <strong>Stakpak</strong> (acquired by Vercel). Technical author featured on the official <strong>SurrealDB</strong> site.
 					</p>
 
 					<!-- Action Buttons -->
@@ -272,7 +272,7 @@ const TURNSTILE_SITE_KEY = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || "0x4AAAA
 									class="card bg-base-200/60 border border-base-300 hover:border-primary/40 transition-all shadow-sm hover:shadow-md flex flex-col justify-between"
 								>
 									{post.data.heroImage && (
-										<figure class="w-full h-44 overflow-hidden border-b border-base-300">
+										<figure class="w-full h-44 overflow-hidden border-b border-base-300 relative">
 											<Image
 												width={600}
 												height={300}
@@ -280,13 +280,23 @@ const TURNSTILE_SITE_KEY = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || "0x4AAAA
 												alt={post.data.title}
 												class="w-full h-full object-cover"
 											/>
+											{post.data.featuredOn && (
+												<span class="absolute top-2.5 right-2.5 badge badge-secondary font-semibold text-xs shadow-md gap-1">
+													★ Featured on {post.data.featuredOn}
+												</span>
+											)}
 										</figure>
 									)}
 									<div class="card-body p-5">
-										<div class="flex items-center gap-2 mb-1">
+										<div class="flex items-center gap-2 mb-1 flex-wrap">
 											<span class="badge badge-primary badge-sm text-xs">
 												<FormattedDate date={post.data.pubDate ?? new Date()} />
 											</span>
+											{post.data.featuredOn && (
+												<span class="badge badge-secondary badge-sm text-xs font-semibold gap-1">
+													★ Featured on {post.data.featuredOn}
+												</span>
+											)}
 										</div>
 										<h3 class="card-title text-lg font-bold text-base-content hover:text-primary transition-colors">
 											{post.data.title}
