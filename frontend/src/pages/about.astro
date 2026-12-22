@@ -7,6 +7,7 @@ import ProfileImage from "../assets/Abdelrahman-Omar-graduate.jpeg";
 <Layout
 	title="About Me"
 	description="Software Engineer | Rust, Distributed Systems & Modern Fullstack"
+	useProse={false}
 >
 	<!-- Profile Hero Header -->
 	<div class="not-prose flex flex-col items-center text-center gap-6 mt-2 mb-12">
@@ -14,16 +15,14 @@ import ProfileImage from "../assets/Abdelrahman-Omar-graduate.jpeg";
 			<div
 				class="w-44 h-44 rounded-full ring-4 ring-primary/80 ring-offset-base-100 ring-offset-4 overflow-hidden shadow-2xl"
 			>
-				<div class="w-full h-full -mt-6">
-					<Image
-						src={ProfileImage}
-						alt="Abdelrahman Omar"
-						width={200}
-						height={200}
-						class="object-cover w-full h-full"
-						loading="eager"
-					/>
-				</div>
+				<Image
+					src={ProfileImage}
+					alt="Abdelrahman Omar"
+					width={200}
+					densities={[1, 2]}
+					class="object-cover object-[50%_20%] w-full h-full"
+					loading="eager"
+				/>
 			</div>
 		</div>
 
@@ -39,7 +38,7 @@ import ProfileImage from "../assets/Abdelrahman-Omar-graduate.jpeg";
 					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
 					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
 				</svg>
-				Alexandria, Egypt &middot; Open to Remote
+				Dubai, UAE &middot; Open to Remote
 			</p>
 		</div>
 
@@ -130,6 +129,27 @@ import ProfileImage from "../assets/Abdelrahman-Omar-graduate.jpeg";
 				</svg>
 				Email
 			</a>
+
+			<a
+				href="tel:+971501981398"
+				class="btn btn-neutral gap-2 border border-base-300 hover:border-primary/40"
+			>
+				<svg
+					xmlns="http://www.w3.org/2000/svg"
+					class="w-5 h-5"
+					fill="none"
+					viewBox="0 0 24 24"
+					stroke="currentColor"
+				>
+					<path
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						stroke-width="2"
+						d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+					></path>
+				</svg>
+				+971 50 198 1398
+			</a>
 		</div>
 	</div>
 
@@ -155,12 +175,45 @@ import ProfileImage from "../assets/Abdelrahman-Omar-graduate.jpeg";
 			</h2>
 
 			<div class="space-y-4">
+				<!-- Freelance Odoo -->
+				<div class="bg-base-200/60 border border-base-300 hover:border-primary/40 transition-all rounded-2xl p-6 shadow-sm">
+					<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
+						<div>
+							<h3 class="text-lg font-bold text-base-content">
+								Odoo Implementer <span class="text-primary font-normal">@ Freelance</span>
+							</h3>
+							<span class="text-xs text-base-content/60">Self-Employed</span>
+						</div>
+						<div class="badge badge-neutral text-xs">
+							September 2026 – November 2026
+						</div>
+					</div>
+					<ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-base-content/85 mb-4">
+						<li>
+							Designed and deployed customized <strong>Odoo ERP</strong> and counter-sales infrastructure, streamlining checkout, FIFO debt reconciliation, and bilingual (Arabic/English) reporting.
+						</li>
+						<li>
+							Built <strong>Python</strong> backend services and automated workflows, cutting manual cashier reconciliation and inventory tracking overhead.
+						</li>
+						<li>
+							Integrated multi-channel payment verification and real-time ledger auditing across <strong>PostgreSQL</strong> relational databases.
+						</li>
+					</ul>
+					<div class="flex flex-wrap gap-1.5 pt-1">
+						<span class="badge badge-outline badge-sm text-xs">Odoo ERP</span>
+						<span class="badge badge-outline badge-sm text-xs">Python</span>
+						<span class="badge badge-outline badge-sm text-xs">PostgreSQL</span>
+						<span class="badge badge-outline badge-sm text-xs">SQL</span>
+						<span class="badge badge-outline badge-sm text-xs">Linux</span>
+					</div>
+				</div>
+
 				<!-- espace -->
 				<div class="bg-base-200/60 border border-base-300 hover:border-primary/40 transition-all rounded-2xl p-6 shadow-sm">
 					<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
 						<div>
 							<h3 class="text-lg font-bold text-base-content">
-								Fullstack Engineer <span class="text-primary font-normal">@ espace</span>
+								Fullstack Engineer Intern <span class="text-primary font-normal">@ espace</span>
 							</h3>
 							<span class="text-xs text-base-content/60">Alexandria, Egypt</span>
 						</div>
@@ -191,7 +244,7 @@ import ProfileImage from "../assets/Abdelrahman-Omar-graduate.jpeg";
 					<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
 						<div>
 							<h3 class="text-lg font-bold text-base-content">
-								Backend Rust Engineer <span class="text-primary font-normal">@ Beseha</span>
+								Fullstack Rust Engineer Intern <span class="text-primary font-normal">@ Beseha</span>
 							</h3>
 							<span class="text-xs text-base-content/60">Remote</span>
 						</div>
@@ -222,7 +275,7 @@ import ProfileImage from "../assets/Abdelrahman-Omar-graduate.jpeg";
 					<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
 						<div>
 							<h3 class="text-lg font-bold text-base-content">
-								Fullstack Rust Engineer <span class="text-primary font-normal">@ Tawuno</span>
+								Fullstack Rust Engineer Intern <span class="text-primary font-normal">@ Tawuno</span>
 							</h3>
 							<span class="text-xs text-base-content/60">Remote</span>
 						</div>
@@ -723,6 +776,25 @@ import ProfileImage from "../assets/Abdelrahman-Omar-graduate.jpeg";
 							stroke-linejoin="round"
 							stroke-width="2"
 							d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+						></path>
+					</svg>
+				</a>
+				<a
+					href="tel:+971501981398"
+					class="btn btn-circle btn-primary btn-outline hover:bg-primary hover:text-primary-content transition-all"
+					aria-label="Call +971 50 198 1398"
+				>
+					<svg
+						class="w-5 h-5"
+						fill="none"
+						stroke="currentColor"
+						viewBox="0 0 24 24"
+					>
+						<path
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							stroke-width="2"
+							d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
 						></path>
 					</svg>
 				</a>

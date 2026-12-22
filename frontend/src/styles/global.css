@@ -146,13 +146,13 @@
 	}
 
 	/* Links */
-	.prose a {
+	.prose :where(a):not(.btn):not(:where(.not-prose, .not-prose *)) {
 		color: var(--nord8);
 		/* Use Frost accent for links */
 		text-decoration: underline;
 	}
 
-	.prose a:hover {
+	.prose :where(a):not(.btn):not(:where(.not-prose, .not-prose *)):hover {
 		color: var(--nord7);
 		/* Use lighter Frost for hover */
 	}
@@ -439,8 +439,7 @@ pre {
 }
 
 .prose p,
-.prose li,
-.prose a {
+.prose li {
 	font-size: 16px;
 	line-height: 1.6;
 	margin-bottom: 1rem;

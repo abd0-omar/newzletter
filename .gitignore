@@ -8,3 +8,27 @@ aws_if_I_exposed_by_mistake_do_not_steal_thank_you.env
 
 # Stakpak session files
 .stakpak/session*
+
+# Raw, uncurated job-search data never goes to GitHub
+brag/inbox/
+.friday-setup-state.json
+*resume*
+*Resume*
+funnel*.csv
+score.json
+score.md
+
+# Scores and reports quote your resume
+*-score.json
+*-score.md
+composite.json
+composite.md
+plan.md
+sync.md
+screen*.json
+screen*.md
+quals*.json
+grades*.json
+linkedin*.txt
+linkedin*.pdf
+Profile.pdf

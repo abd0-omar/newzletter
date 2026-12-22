@@ -1,0 +1,199 @@
+{
+  "_about": "Master record for your job search. Lives in your portfolio repo next to brag/ and case-studies/. GitHub, your resume and LinkedIn are built from this file and checked against it with scripts/sync_check.py. Keep it public-safe: no client names under NDA, no private links.",
+  "profile": {
+    "name": "Abdelrahman Omar",
+    "headline": "Software Engineer · Rust, Distributed Systems & Backend APIs",
+    "target_role": "Software Engineer",
+    "onet_code": "15-1252.00",
+    "summary": "Software engineer based in Dubai, UAE specializing in Rust backend services, distributed systems, and automated data pipelines. Built production APIs and Kubernetes-native tooling at espace, Beseha, and Tawuno, delivered custom Odoo ERP and PostgreSQL ledger infrastructure, and shipped 6+ merged security-hardening PRs to Stakpak (acquired by Vercel).",
+    "location": "Dubai, UAE",
+    "email": "abdelrahman.omar.elgendy@gmail.com",
+    "phone": "+971 50 198 1398"
+  },
+  "links": {
+    "site": "https://talga.dev",
+    "github": "https://github.com/abd0-omar",
+    "linkedin": "https://www.linkedin.com/in/abdelrahman-omar-dev"
+  },
+  "education_line": "B.S. Computer Science (SIM Program), Alexandria University, June 2025",
+  "experience": [
+    {
+      "title": "Odoo Implementer",
+      "org": "Freelance",
+      "start": "2026-09",
+      "end": "2026-11",
+      "highlights": [
+        "brag/entries/2026-12-22-baseline.md#designed-and-deployed-custom-odoo-erp-and-counter-sales-infrastructure",
+        "brag/entries/2026-12-22-baseline.md#built-python-backend-services-and-postgresql-ledger-auditing"
+      ]
+    },
+    {
+      "title": "Fullstack Engineer Intern",
+      "org": "espace",
+      "start": "2026-07",
+      "end": "2026-09",
+      "highlights": [
+        "brag/entries/2026-12-22-baseline.md#built-executive-dashboard-and-airbyte-jira-sync-pipelines",
+        "brag/entries/2026-12-22-baseline.md#automated-anomaly-detection-and-alerting-with-n8n"
+      ]
+    },
+    {
+      "title": "Fullstack Rust Engineer Intern",
+      "org": "Beseha",
+      "start": "2026-04",
+      "end": "2026-07",
+      "highlights": [
+        "brag/entries/2026-12-22-baseline.md#built-woocommerce-compatible-rest-api-in-rust",
+        "brag/entries/2026-12-22-baseline.md#led-background-media-processing-engine-for-images-and-3d-models"
+      ]
+    },
+    {
+      "title": "Fullstack Rust Engineer Intern",
+      "org": "Tawuno",
+      "start": "2025-07",
+      "end": "2025-12",
+      "highlights": [
+        "brag/entries/2026-12-22-baseline.md#built-rust-backend-apis-on-kubernetes-with-axum-and-surrealdb",
+        "brag/entries/2026-12-22-baseline.md#standardized-local-kubernetes-dev-environments-with-tilt-and-minikube"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "newzletter",
+      "one_liner": "Production Rust newsletter API and async worker engine (Axum, SQLx, SQLite + Litestream S3) powering talga.dev",
+      "url": "https://talga.dev",
+      "repo": "https://github.com/abd0-omar/newzletter",
+      "depth": 3,
+      "skills": [
+        "Rust",
+        "SQL",
+        "REST APIs",
+        "Redis",
+        "Docker",
+        "CI/CD",
+        "Git",
+        "Testing",
+        "Observability",
+        "HTML"
+      ],
+      "evidence": [
+        "integration and property tests (wiremock, quickcheck)",
+        "GitHub Actions CI",
+        "live double opt-in demo on Fly.io",
+        "Litestream S3 continuous replication",
+        "structured tracing (tracing-bunyan-formatter)"
+      ],
+      "case_study": "case-studies/newzletter.md"
+    },
+    {
+      "name": "stakpak-agent",
+      "one_liner": "6+ merged PRs hardening a Rust AI DevOps CLI/TUI and MCP agent (acquired by Vercel) with Tokio actor-model secret redaction",
+      "url": "https://github.com/stakpak/agent/pull/354",
+      "repo": "https://github.com/stakpak/agent",
+      "depth": 4,
+      "skills": [
+        "Rust",
+        "Model Context Protocol (MCP)",
+        "Security",
+        "AI agents",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Git",
+        "CI/CD"
+      ],
+      "evidence": [
+        "PR #354 thread-safe Tokio channel secret redaction",
+        "6+ merged open-source PRs including MCP client integration (#390) and password security (#377)"
+      ],
+      "case_study": "case-studies/stakpak-agent.md"
+    },
+    {
+      "name": "todoapp_graphql",
+      "one_liner": "Hexagonal-architecture GraphQL task monorepo with Rust (Axum, async-graphql, PostgreSQL, Redis) backend and React/TypeScript Shadcn frontend",
+      "url": "https://github.com/abd0-omar/todoapp_graphql",
+      "repo": "https://github.com/abd0-omar/todoapp_graphql",
+      "depth": 1,
+      "skills": [
+        "TypeScript",
+        "React",
+        "GraphQL",
+        "PostgreSQL",
+        "SQL",
+        "Redis",
+        "Rust",
+        "Testing",
+        "CI/CD"
+      ],
+      "evidence": [
+        "ports-and-adapters architecture documented in README",
+        "Atlas + Refinery migrations and Clorinde type-safe SQL queries",
+        "automated tests and GitHub Actions CI"
+      ],
+      "case_study": "case-studies/todoapp_graphql.md"
+    },
+    {
+      "name": "cinema-booking-app",
+      "one_liner": "Concurrent Rust seat-booking backend implementing Redis pessimistic holds, SQLite durable persistence, and Ed25519 JWT auth via Trailbase",
+      "url": "https://github.com/abd0-omar/cinema-booking-app",
+      "repo": "https://github.com/abd0-omar/cinema-booking-app",
+      "depth": 1,
+      "skills": [
+        "Rust",
+        "SQL",
+        "Redis",
+        "REST APIs",
+        "Security",
+        "Testing",
+        "CI/CD"
+      ],
+      "evidence": [
+        "Redis pessimistic seat holds and confirmation flow",
+        "integration tests and GitHub Actions CI",
+        "demo recording in README"
+      ],
+      "case_study": "case-studies/cinema-booking-app.md"
+    },
+    {
+      "name": "azizo",
+      "one_liner": "Reverse-engineered Rust library (azizo-core, published on crates.io under Apache-2.0) for Windows ASUS Splendid display control",
+      "url": "https://crates.io/crates/azizo-core",
+      "repo": "https://github.com/abd0-omar/azizo",
+      "depth": 1,
+      "skills": [
+        "Rust",
+        "Git"
+      ],
+      "evidence": [
+        "published crate on crates.io (azizo-core)",
+        "Apache-2.0 license and demo in README"
+      ],
+      "case_study": "case-studies/azizo.md"
+    },
+    {
+      "name": "odoo-erp-counter-sales",
+      "one_liner": "Custom Odoo ERP and counter-sales platform with Python backend automation, FIFO debt reconciliation, bilingual Arabic/English reporting, and PostgreSQL ledger auditing",
+      "url": "",
+      "repo": "",
+      "depth": 1,
+      "skills": [
+        "Python",
+        "PostgreSQL",
+        "SQL",
+        "Linux"
+      ],
+      "evidence": [
+        "production counter-sales deployment",
+        "real-time PostgreSQL ledger auditing and multi-channel payment verification"
+      ],
+      "case_study": "case-studies/odoo-erp-counter-sales.md"
+    }
+  ],
+  "brag": {
+    "entries": "brag/entries",
+    "inbox": "brag/inbox",
+    "_note": "Friday Setup writes raw pulls to brag/inbox (git-ignored). Curated, public-safe entries are promoted to brag/entries and can be published as a Shipped log on your site."
+  },
+  "_depth_ladder": "1 local | 2 deployed | 3 engineered (tests, CI, evals, ADRs, observability) | 4 used (real users, measured outcome)"
+}

@@ -10,6 +10,7 @@ import { Image } from "astro:assets";
 
 type Props = CollectionEntry<"blog">["data"] & {
 	headings?: MarkdownHeading[];
+	useProse?: boolean;
 };
 
 const {
@@ -21,6 +22,7 @@ const {
 	featuredUrl,
 	featuredOn,
 	headings = [],
+	useProse = true,
 } = Astro.props;
 ---
 
@@ -130,9 +132,15 @@ const {
 					}
 
 					<!-- Blog Content -->
-					<div class="prose prose-lg max-w-none">
-						<slot />
-					</div>
+					{
+						useProse ? (
+							<div class="prose prose-lg max-w-none">
+								<slot />
+							</div>
+						) : (
+							<slot />
+						)
+					}
 				</div>
 			</article>
 		</main>
