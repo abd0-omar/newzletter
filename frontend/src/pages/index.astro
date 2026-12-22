@@ -110,16 +110,14 @@ const TURNSTILE_SITE_KEY = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || "0x4AAAA
 
 				<div class="avatar shrink-0">
 					<div class="w-36 h-36 sm:w-44 sm:h-44 rounded-2xl ring-4 ring-primary/80 ring-offset-base-100 ring-offset-4 overflow-hidden shadow-2xl">
-						<div class="w-full h-full -mt-4">
-							<Image
-								src={ProfileImage}
-								alt="Abdelrahman Omar"
-								width={180}
-								height={180}
-								class="object-cover w-full h-full"
-								loading="eager"
-							/>
-						</div>
+						<Image
+							src={ProfileImage}
+							alt="Abdelrahman Omar"
+							width={180}
+							densities={[1, 2]}
+							class="object-cover object-[50%_20%] w-full h-full"
+							loading="eager"
+						/>
 					</div>
 				</div>
 			</section>
