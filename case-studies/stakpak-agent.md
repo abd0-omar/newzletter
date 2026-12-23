@@ -1,6 +1,6 @@
 # Security-Hardening Open-Source Contributions to Stakpak (Acquired by Vercel)
 
-**Live:** https://github.com/stakpak/agent/pull/354 · **Code:** https://github.com/stakpak/agent · **Skills proven:** Rust, Model Context Protocol (MCP), Security, AI agents, Docker, Kubernetes, Linux, Git, CI/CD
+**Live:** https://github.com/stakpak/agent/pull/354 · **Code:** https://github.com/stakpak/agent · **Skills proven:** Rust, Model Context Protocol (MCP), Security, AI agents, Docker, Linux, Git, CI/CD
 
 ## The story
 **Context.** Contributed to Stakpak's open-source Rust AI DevOps agent used across CLI/TUI and Model Context Protocol (MCP) environments (later acquired by Vercel).
