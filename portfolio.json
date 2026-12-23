@@ -121,7 +121,7 @@
     {
       "name": "exec-hub-showcase",
       "one_liner": "Full-stack executive analytics platform showcase (Next.js 16, Rails 8.1, PostgreSQL, Redis/Sidekiq, Airbyte, n8n) built during eSpace internship — architecture docs and 20s launch video",
-      "url": "https://github.com/abd0-omar/exec-hub-showcase",
+      "url": "https://talga.dev/projects/exec-hub/",
       "repo": "https://github.com/abd0-omar/exec-hub-showcase",
       "depth": 2,
       "skills": [

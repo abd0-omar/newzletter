@@ -1,0 +1,149 @@
+---
+import Layout from "../../layouts/BlogPost.astro";
+---
+
+<Layout
+	title="Exec Hub — Executive Analytics Platform"
+	description="Full-stack architecture showcase and 20s product launch video of Exec Hub (PSCS Command Center) built at eSpace with Next.js 16, Ruby on Rails 8.1, PostgreSQL, Redis/Sidekiq, Airbyte, and n8n."
+	useProse={false}
+>
+	<div class="space-y-10">
+		<!-- Header Badges & Action Links -->
+		<section class="not-prose flex flex-col items-center text-center gap-4">
+			<div class="flex flex-wrap justify-center gap-2">
+				<span class="badge badge-primary font-semibold">Fullstack Engineer Intern @ eSpace</span>
+				<span class="badge badge-neutral">July 2026 – September 2026</span>
+				<span class="badge badge-secondary badge-outline">Documentation &amp; Video Showcase</span>
+			</div>
+
+			<p class="text-base sm:text-lg text-base-content/85 max-w-2xl leading-relaxed">
+				Centralized executive analytics platform automating Jira utilization reporting, timesheet compliance, ActiveAdmin RBAC operations, and cached AI insights for leadership.
+			</p>
+
+			<div class="flex flex-wrap justify-center gap-3 pt-1">
+				<a
+					href="https://github.com/abd0-omar/exec-hub-showcase"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="btn btn-primary gap-2 shadow-md"
+				>
+					<svg class="w-5 h-5 fill-current" viewBox="0 0 16 16" aria-hidden="true">
+						<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
+					</svg>
+					View Full Architecture Repo
+				</a>
+				<a
+					href="https://github.com/abd0-omar/exec-hub-showcase/blob/main/docs/architecture.md"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="btn btn-neutral border border-base-300"
+				>
+					System Architecture Docs &rarr;
+				</a>
+				<a
+					href="https://github.com/abd0-omar/exec-hub-showcase/blob/main/docs/my-contributions.md"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="btn btn-neutral border border-base-300"
+				>
+					My Contributions &rarr;
+				</a>
+			</div>
+		</section>
+
+		<!-- Native HTML5 Video Player -->
+		<section class="not-prose space-y-3">
+			<div class="rounded-2xl overflow-hidden border border-base-300 bg-base-200 shadow-xl">
+				<video
+					controls
+					playsinline
+					preload="metadata"
+					poster="/videos/exec-hub-poster.jpg"
+					class="w-full aspect-video bg-black"
+				>
+					<source src="/videos/exec-hub-demo.mp4" type="video/mp4" />
+					Your browser does not support inline video playback.
+					<a href="/videos/exec-hub-demo.mp4" class="link link-primary">Download the 1080p MP4 directly</a>.
+				</video>
+			</div>
+			<p class="text-xs text-center text-base-content/65">
+				20s · 1080p product launch walkthrough with audio. All names and operational metrics shown in the video are 100% fictional placeholder data; no proprietary source code or company records are published.
+			</p>
+		</section>
+
+		<!-- Problem & Outcome -->
+		<section class="not-prose bg-base-200/60 border border-base-300 rounded-2xl p-6 sm:p-8 space-y-4">
+			<h2 class="text-xl sm:text-2xl font-bold text-primary flex items-center gap-2">
+				<span class="text-secondary">&gt;</span> Problem &amp; Architecture Overview
+			</h2>
+			<p class="text-sm sm:text-base text-base-content/85 leading-relaxed">
+				Previously, the PSCS team manually compiled monthly utilization reports from Jira worklogs and pasted them into AI tools for analysis—producing static snapshots that quickly went stale.
+			</p>
+			<p class="text-sm sm:text-base text-base-content/85 leading-relaxed">
+				<strong>Exec Hub</strong> automates the pipeline end-to-end: scheduled <strong>Airbyte</strong> 24-hour ingestion from Jira Cloud and Google Sheets into <strong>PostgreSQL 16</strong> Scenic SQL views, domain services and RBAC in a <strong>Ruby on Rails 8.1 API</strong>, asynchronous <strong>Sidekiq/Redis</strong> queues + <strong>n8n</strong> AI insights with cache-first storage (reducing redundant monthly LLM spend by ~90% vs. per-request calls), and a <strong>Next.js 16 / React / TypeScript</strong> executive cockpit.
+			</p>
+		</section>
+
+		<!-- My Engineering Contributions -->
+		<section class="not-prose space-y-4">
+			<h2 class="text-xl sm:text-2xl font-bold text-primary flex items-center gap-2">
+				<span class="text-secondary">&gt;</span> Key Engineering Contributions &amp; Decisions
+			</h2>
+
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+				<div class="bg-base-200/60 border border-base-300 rounded-2xl p-5 space-y-2">
+					<h3 class="font-bold text-base text-base-content">Executive Summary &amp; Health UI</h3>
+					<p class="text-sm text-base-content/80 leading-relaxed">
+						Built strongly typed KPI <code>MetricCard</code> components, <code>CapacityBreakdownFlow</code>, and a semicircular SVG <code>TeamHealthGauge</code> with runtime <strong>Zod</strong> validation, semantic design tokens, and ESLint 9 flat-config migration.
+					</p>
+				</div>
+
+				<div class="bg-base-200/60 border border-base-300 rounded-2xl p-5 space-y-2">
+					<h3 class="font-bold text-base text-base-content">Google OAuth SSO &amp; Next.js BFF</h3>
+					<p class="text-sm text-base-content/80 leading-relaxed">
+						Built <code>GET /api/v1/auth/session</code>, structured API error envelopes, OpenAPI 3.0 (Rswag) specs, and <code>@espace.com.eg</code> hosted-domain enforcement using <code>HttpOnly</code> BFF cookies with Rails as the sole identity authority.
+					</p>
+				</div>
+
+				<div class="bg-base-200/60 border border-base-300 rounded-2xl p-5 space-y-2">
+					<h3 class="font-bold text-base text-base-content">Passwordless Users &amp; ActiveAdmin RBAC</h3>
+					<p class="text-sm text-base-content/80 leading-relaxed">
+						Designed passwordless user migrations with Devise trackable audit fields, domain whitelisting across 4 executive roles (CEO, CTO, COO, PSCS Head), Dockerized Tailwind asset builds, and RSpec unit tests.
+					</p>
+				</div>
+
+				<div class="bg-base-200/60 border border-base-300 rounded-2xl p-5 space-y-2">
+					<h3 class="font-bold text-base text-base-content">Airbyte Compliance, Sidekiq &amp; CI Security</h3>
+					<p class="text-sm text-base-content/80 leading-relaxed">
+						Extracted Airbyte-backed Jira timesheet compliance into a paginated service layer, isolated <code>jira_*</code> tables from Rails migrations, wired ActiveJob + Sidekiq/Redis queues for AI insights, and patched a <code>mail</code> gem CVE caught by <code>bundler-audit</code> in CI.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Stack -->
+		<section class="not-prose bg-base-200/50 border border-base-300 rounded-2xl p-6 space-y-3">
+			<h2 class="text-lg font-bold text-primary">Tech Stack</h2>
+			<div class="flex flex-wrap gap-2">
+				<span class="badge badge-primary badge-outline">Next.js 16</span>
+				<span class="badge badge-primary badge-outline">React 19</span>
+				<span class="badge badge-primary badge-outline">TypeScript</span>
+				<span class="badge badge-outline">Tailwind CSS v4</span>
+				<span class="badge badge-outline">Ruby on Rails 8.1</span>
+				<span class="badge badge-outline">PostgreSQL 16</span>
+				<span class="badge badge-outline">Redis &amp; Sidekiq</span>
+				<span class="badge badge-outline">Airbyte</span>
+				<span class="badge badge-outline">n8n</span>
+				<span class="badge badge-outline">Docker</span>
+				<span class="badge badge-outline">ActiveAdmin</span>
+				<span class="badge badge-outline">RSpec / Rswag</span>
+			</div>
+		</section>
+
+		<!-- Back Navigation -->
+		<div class="not-prose flex justify-between items-center pt-4 border-t border-base-300 text-sm">
+			<a href="/" class="link link-primary hover:underline">&larr; Back to Home</a>
+			<a href="/about" class="link link-primary hover:underline">Full Experience &amp; About &rarr;</a>
+		</div>
+	</div>
+</Layout>

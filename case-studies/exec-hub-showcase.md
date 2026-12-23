@@ -1,6 +1,6 @@
 # Exec Hub — Centralized Executive Analytics Platform (`exec-hub-showcase`)
 
-**Live:** https://github.com/abd0-omar/exec-hub-showcase/blob/main/media/brag.mp4 · **Code:** https://github.com/abd0-omar/exec-hub-showcase · **Skills proven:** TypeScript, React, Next.js, CSS, Tailwind CSS, Ruby, Ruby on Rails, PostgreSQL, SQL, Redis, Docker, Jira, ETL / ELT, Security, Testing, System design
+**Live:** https://talga.dev/projects/exec-hub/ · **Code:** https://github.com/abd0-omar/exec-hub-showcase · **Skills proven:** TypeScript, React, Next.js, CSS, Tailwind CSS, Ruby, Ruby on Rails, PostgreSQL, SQL, Redis, Docker, Jira, ETL / ELT, Security, Testing, System design
 
 ## The story
 **Context.** Built during my Fullstack Engineer Internship at **eSpace Technologies** (July – September 2026) to replace slow, manual monthly Jira utilization reports with a centralized executive analytics cockpit (PSCS Command Center).
@@ -19,4 +19,4 @@
 ## The evidence
 - Architecture documentation: https://github.com/abd0-omar/exec-hub-showcase/blob/main/docs/architecture.md
 - Detailed contributions log: https://github.com/abd0-omar/exec-hub-showcase/blob/main/docs/my-contributions.md
-- 20s 1080p launch video & GIF walkthrough: https://github.com/abd0-omar/exec-hub-showcase/blob/main/media/brag.mp4
+- 20s 1080p launch video & case study: https://talga.dev/projects/exec-hub/
