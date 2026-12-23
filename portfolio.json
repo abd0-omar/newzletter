@@ -5,7 +5,7 @@
     "headline": "Software Engineer · Rust, Distributed Systems & Backend APIs",
     "target_role": "Software Engineer",
     "onet_code": "15-1252.00",
-    "summary": "Software engineer based in Dubai, UAE specializing in Rust backend services, distributed systems, and automated data pipelines. Built production APIs and Kubernetes-native tooling at espace, Beseha, and Tawuno, delivered custom Odoo ERP and PostgreSQL ledger infrastructure, and shipped 6+ merged security-hardening PRs to Stakpak (acquired by Vercel).",
+    "summary": "Software engineer based in Dubai, UAE specializing in Rust backend services, distributed systems, and automated data pipelines. Built production Rust, REST, and GraphQL APIs at eSpace, Beseha, and Tawuno, delivered custom Odoo ERP and PostgreSQL ledger infrastructure, and shipped 6+ merged security-hardening PRs to Stakpak (acquired by Vercel).",
     "location": "Dubai, UAE",
     "email": "abdelrahman.omar.elgendy@gmail.com",
     "phone": "+971 50 198 1398"
@@ -29,7 +29,7 @@
     },
     {
       "title": "Fullstack Engineer Intern",
-      "org": "espace",
+      "org": "eSpace",
       "start": "2026-07",
       "end": "2026-09",
       "highlights": [
@@ -48,13 +48,23 @@
       ]
     },
     {
+      "title": "Open Source Contributor",
+      "org": "Stakpak",
+      "start": "2025-11",
+      "end": "2026-01",
+      "highlights": [
+        "brag/entries/2026-12-22-baseline.md#re-architected-secret-redaction-with-tokio-actor-model-in-stakpak",
+        "brag/entries/2026-12-22-baseline.md#shipped-6-merged-prs-across-mcp-security-and-tui-in-stakpak"
+      ]
+    },
+    {
       "title": "Fullstack Rust Engineer Intern",
       "org": "Tawuno",
       "start": "2025-07",
       "end": "2025-12",
       "highlights": [
-        "brag/entries/2026-12-22-baseline.md#built-rust-backend-apis-on-kubernetes-with-axum-and-surrealdb",
-        "brag/entries/2026-12-22-baseline.md#standardized-local-kubernetes-dev-environments-with-tilt-and-minikube"
+        "brag/entries/2026-12-22-baseline.md#built-rust-backend-apis-with-axum-and-surrealdb",
+        "brag/entries/2026-12-22-baseline.md#standardized-local-dev-environments-with-tilt-and-minikube"
       ]
     }
   ],
@@ -88,7 +98,7 @@
     },
     {
       "name": "stakpak-agent",
-      "one_liner": "6+ merged PRs hardening a Rust AI DevOps CLI/TUI and MCP agent (acquired by Vercel) with Tokio actor-model secret redaction",
+      "one_liner": "6 merged PRs hardening a Rust AI DevOps CLI/TUI and MCP agent (acquired by Vercel) with Tokio actor-model secret redaction",
       "url": "https://github.com/stakpak/agent/pull/354",
       "repo": "https://github.com/stakpak/agent",
       "depth": 4,
@@ -98,16 +108,46 @@
         "Security",
         "AI agents",
         "Docker",
-        "Kubernetes",
         "Linux",
         "Git",
         "CI/CD"
       ],
       "evidence": [
-        "PR #354 thread-safe Tokio channel secret redaction",
-        "6+ merged open-source PRs including MCP client integration (#390) and password security (#377)"
+        "PR #354 thread-safe Tokio actor-model SecretManager redaction",
+        "6 merged open-source PRs (#303, #352, #354, #357, #377, #390) across concurrency, MCP integration, and password security"
       ],
       "case_study": "case-studies/stakpak-agent.md"
+    },
+    {
+      "name": "exec-hub-showcase",
+      "one_liner": "Full-stack executive analytics platform showcase (Next.js 16, Rails 8.1, PostgreSQL, Redis/Sidekiq, Airbyte, n8n) built during eSpace internship — architecture docs and 20s launch video",
+      "url": "https://github.com/abd0-omar/exec-hub-showcase",
+      "repo": "https://github.com/abd0-omar/exec-hub-showcase",
+      "depth": 2,
+      "skills": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "CSS",
+        "Tailwind CSS",
+        "Ruby",
+        "Ruby on Rails",
+        "PostgreSQL",
+        "SQL",
+        "Redis",
+        "Docker",
+        "Jira",
+        "ETL / ELT",
+        "Security",
+        "Testing",
+        "System design"
+      ],
+      "evidence": [
+        "12.7KB architecture and contribution documentation (README + docs/architecture.md + docs/my-contributions.md)",
+        "20s 1080p product launch video (media/brag.mp4) and animated GIF walkthrough",
+        "Google OAuth SSO BFF session flow, ActiveAdmin RBAC, Airbyte-to-PostgreSQL Scenic views, and RSpec/CI hardening"
+      ],
+      "case_study": "case-studies/exec-hub-showcase.md"
     },
     {
       "name": "todoapp_graphql",
