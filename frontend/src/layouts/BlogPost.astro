@@ -141,6 +141,19 @@ const {
 							<slot />
 						)
 					}
+
+					{
+						pubDate !== undefined && (
+							<div class="not-prose mt-10 pt-6 border-t border-base-300 flex justify-between items-center text-sm">
+								<a href="/#writing" class="link link-primary hover:underline">
+									&larr; Back to all articles
+								</a>
+								<a href="/" class="link link-primary hover:underline">
+									Portfolio Home &rarr;
+								</a>
+							</div>
+						)
+					}
 				</div>
 			</article>
 		</main>

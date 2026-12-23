@@ -22,9 +22,9 @@ use tower_sessions_redis_store::{
 };
 
 use crate::routes::{
-    admin_dashboard, blog_index, blog_post, change_password, change_password_form, confirm,
-    health_check, home, log_out, login, login_form, publish_newsletter, publish_newsletter_form,
-    subscribe, xkcd_proxy,
+    about_redirect, admin_dashboard, blog_post, blog_redirect, change_password,
+    change_password_form, confirm, health_check, home, log_out, login, login_form,
+    publish_newsletter, publish_newsletter_form, subscribe, xkcd_proxy,
 };
 use crate::{
     authentication::reject_anonymous_users,
@@ -103,7 +103,10 @@ pub async fn run(
         .route("/health_check", get(health_check))
         .route("/subscriptions", post(subscribe))
         .route("/subscriptions/confirm", get(confirm))
-        .route("/blog", get(blog_index))
+        .route("/about", get(about_redirect))
+        .route("/about/", get(about_redirect))
+        .route("/blog", get(blog_redirect))
+        .route("/blog/", get(blog_redirect))
         .route("/blog/{slug}", get(blog_post))
         .route("/api/xkcd", get(xkcd_proxy))
         .nest("/admin", admin_routes)

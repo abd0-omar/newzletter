@@ -1,17 +1,18 @@
 use axum::{
     extract::Path,
-    response::{Html, IntoResponse},
+    response::{Html, IntoResponse, Redirect},
 };
 use std::fs;
 use std::path::PathBuf;
 
-/// Handler for the blog index page that lists all blog posts
-pub async fn blog_index() -> impl IntoResponse {
-    let blog_path = PathBuf::from("frontend/dist/blog/index.html");
-    match fs::read_to_string(blog_path) {
-        Ok(content) => Html(content).into_response(),
-        Err(_) => (axum::http::StatusCode::NOT_FOUND, "Blog index not found").into_response(),
-    }
+/// Redirect legacy /blog index requests to the unified writing section on the home page
+pub async fn blog_redirect() -> impl IntoResponse {
+    Redirect::temporary("/#writing")
+}
+
+/// Redirect legacy /about requests to the unified experience section on the home page
+pub async fn about_redirect() -> impl IntoResponse {
+    Redirect::temporary("/#experience")
 }
 
 /// Handler for individual blog posts

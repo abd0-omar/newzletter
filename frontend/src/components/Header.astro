@@ -1,11 +1,6 @@
 ---
 import HeaderLink from "./HeaderLink.astro";
 import { SITE_TITLE } from "../consts";
-
-// Get the current path to determine which links to show
-const pathname = Astro.url.pathname;
-// const isAdminPage = pathname.startsWith("/admin") || pathname === "/login";
-// const isLoggedIn = Astro.cookies.get("session")?.value !== undefined;
 ---
 
 <header class="navbar bg-base-100 shadow-lg sticky top-0 z-50">
@@ -23,37 +18,25 @@ const pathname = Astro.url.pathname;
 
 	<div class="navbar-center hidden lg:flex">
 		<ul class="menu menu-horizontal px-1" style="font-size: 18px;">
-			<li><HeaderLink href="/">Home</HeaderLink></li>
-			<li><HeaderLink href="/blog">Blog</HeaderLink></li>
-			<li><HeaderLink href="/about">About</HeaderLink></li>
-			<!-- {
-				!isLoggedIn && ( -->
-			<!-- <li>
-				<HeaderLink href="/subscriptions">Subscribe</HeaderLink>
-			</li> -->
-			<!-- )
-			}
-			{
-				isLoggedIn && ( -->
-			<!-- <>
-						<li>
-							<HeaderLink href="/dashboard">Dashboard</HeaderLink>
-						</li>
-						<li>
-							<HeaderLink href="/admin/newsletters">
-								Publish
-							</HeaderLink>
-						</li>
-					</> -->
-			<!-- )
-			} -->
+			<li>
+				<HeaderLink href="/#projects" matchPrefix="/projects">
+					Projects
+				</HeaderLink>
+			</li>
+			<li><HeaderLink href="/#experience">Experience</HeaderLink></li>
+			<li>
+				<HeaderLink href="/#writing" matchPrefix="/blog">
+					Writing
+				</HeaderLink>
+			</li>
+			<li><HeaderLink href="/#demo">Live Demo</HeaderLink></li>
 		</ul>
 	</div>
 
 	<div class="navbar-end">
 		<!-- Mobile menu dropdown -->
 		<div class="dropdown dropdown-end lg:hidden">
-			<label tabindex="0" class="btn btn-ghost btn-circle">
+			<label tabindex="0" class="btn btn-ghost btn-circle" aria-label="Open navigation menu">
 				<svg
 					class="w-5 h-5"
 					fill="none"
@@ -69,58 +52,46 @@ const pathname = Astro.url.pathname;
 			</label>
 			<ul
 				tabindex="0"
-				class="dropdown-content menu p-2 shadow bg-base-100 rounded-box w-52"
+				class="dropdown-content menu p-2 shadow bg-base-100 rounded-box w-52 border border-base-300"
 				style="font-size: 18px;"
 			>
-				<li><HeaderLink href="/">Home</HeaderLink></li>
-				<li><HeaderLink href="/blog">Blog</HeaderLink></li>
-				<li><HeaderLink href="/about">About</HeaderLink></li>
-				<!-- {
-					!isLoggedIn && ( -->
 				<li>
-					<HeaderLink href="/subscriptions"> Subscribe </HeaderLink>
+					<HeaderLink
+						href="/#projects"
+						matchPrefix="/projects"
+						class="mobile-nav-link"
+					>
+						Projects
+					</HeaderLink>
 				</li>
-				<!-- )
-				}
-				{
-					isLoggedIn && (
-						<>
-							<li>
-								<HeaderLink href="/dashboard">
-									Dashboard
-								</HeaderLink>
-							</li>
-							<li>
-								<HeaderLink href="/admin/newsletters">
-									Publish
-								</HeaderLink>
-							</li>
-						</>
-					)
-				} -->
+				<li>
+					<HeaderLink href="/#experience" class="mobile-nav-link">
+						Experience
+					</HeaderLink>
+				</li>
+				<li>
+					<HeaderLink
+						href="/#writing"
+						matchPrefix="/blog"
+						class="mobile-nav-link"
+					>
+						Writing
+					</HeaderLink>
+				</li>
+				<li>
+					<HeaderLink href="/#demo" class="mobile-nav-link">
+						Live Demo
+					</HeaderLink>
+				</li>
 			</ul>
 		</div>
-
-		<!-- Auth buttons -->
-		<!-- <div class="hidden sm:flex gap-2"> -->
-		<!-- {
-				!isLoggedIn ? ( -->
-		<a href="/login" class="btn btn-primary btn-sm"> Login </a>
-		<!-- ) : (
-					<form action="/admin/logout" method="post" class="m-0">
-						<button type="submit" class="btn btn-ghost btn-sm">
-							Logout
-						</button>
-					</form>
-				)
-			} -->
-		<!-- </div> -->
 
 		<!-- Social links - hidden on mobile -->
 		<div class="hidden sm:flex gap-2 ml-2">
 			<a
 				href="https://github.com/abd0-omar"
 				target="_blank"
+				rel="noopener noreferrer"
 				class="btn btn-ghost btn-circle btn-sm"
 				aria-label="Go to abdo's GitHub repo"
 				style="font-size: 18px;"
@@ -140,6 +111,7 @@ const pathname = Astro.url.pathname;
 			<a
 				href="https://www.linkedin.com/in/abdelrahman-omar-dev/"
 				target="_blank"
+				rel="noopener noreferrer"
 				class="btn btn-ghost btn-circle btn-sm"
 				aria-label="Go to Abdelrahman's LinkedIn profile"
 				style="font-size: 18px;"
@@ -175,3 +147,11 @@ const pathname = Astro.url.pathname;
 		</div>
 	</div>
 </header>
+
+<script>
+	document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+		link.addEventListener("click", () => {
+			(document.activeElement as HTMLElement | null)?.blur();
+		});
+	});
+</script>
