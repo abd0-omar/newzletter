@@ -2,10 +2,10 @@
   "_about": "Master record for your job search. Lives in your portfolio repo next to brag/ and case-studies/. GitHub, your resume and LinkedIn are built from this file and checked against it with scripts/sync_check.py. Keep it public-safe: no client names under NDA, no private links.",
   "profile": {
     "name": "Abdelrahman Omar",
-    "headline": "Software Engineer · Rust, Distributed Systems & Backend APIs",
+    "headline": "Software Engineer · Rust, Backend APIs & Fullstack Systems",
     "target_role": "Software Engineer",
     "onet_code": "15-1252.00",
-    "summary": "Software engineer based in Dubai, UAE specializing in Rust backend services, distributed systems, and automated data pipelines. Built production Rust, REST, and GraphQL APIs at eSpace, Beseha, and Tawuno, delivered custom Odoo ERP and PostgreSQL ledger infrastructure, and shipped 6+ merged security-hardening PRs to Stakpak (acquired by Vercel).",
+    "summary": "Software engineer based in Dubai, UAE specializing in Rust backend services, fullstack web APIs, and automated data pipelines. Built production Rust, REST, and GraphQL APIs at eSpace, Beseha, and Tawuno, delivered custom Odoo ERP and PostgreSQL ledger infrastructure, and shipped 6+ merged security-hardening PRs to Stakpak (acquired by Vercel).",
     "location": "Dubai, UAE",
     "email": "abdelrahman.omar.elgendy@gmail.com",
     "phone": "+971 50 198 1398"

@@ -17,7 +17,7 @@ async fn home_page_serves_unified_portfolio_sections() {
     assert!(body.contains(r#"id="projects""#));
     assert!(body.contains(r#"id="experience""#));
     assert!(body.contains(r#"id="writing""#));
-    assert!(body.contains(r#"id="demo""#));
+    assert!(body.contains(r#"id="newsletter""#));
     assert!(body.contains("/blog/surrealdb-xor-check/"));
     assert!(body.contains("/blog/astro-rust/"));
     assert!(body.contains("/blog/linkedin-queens-game/"));
