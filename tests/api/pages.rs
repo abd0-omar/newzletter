@@ -20,6 +20,9 @@ async fn home_page_serves_unified_portfolio_sections() {
     assert!(body.contains(r#"id="newsletter""#));
     assert!(body.contains("/blog/surrealdb-xor-check/"));
     assert!(body.contains("/blog/astro-rust/"));
+    assert!(body
+        .contains("How to use Askama and Axum with Astro for server-side dynamic data injection"));
+    assert!(!body.to_ascii_lowercase().contains("rinja"));
     assert!(body.contains("/blog/linkedin-queens-game/"));
     assert!(body.contains("/projects/exec-hub/"));
     assert!(body.contains(r#"href="/login""#));
@@ -76,6 +79,7 @@ async fn individual_blog_posts_and_project_pages_remain_accessible() {
 
     for path in [
         "/blog/surrealdb-xor-check",
+        "/blog/astro-rust",
         "/blog/linkedin-queens-game",
         "/projects/exec-hub/",
     ] {
@@ -91,6 +95,17 @@ async fn individual_blog_posts_and_project_pages_remain_accessible() {
             200,
             "expected 200 OK for {path}"
         );
+
+        if path == "/blog/astro-rust" {
+            let body = response.text().await.unwrap();
+            assert!(body.contains("Integrating Rust with Astro Using Askama"));
+            assert!(body.contains("#customizing-askama-syntax"));
+            assert!(body.contains("<code>askama.toml</code>"));
+            assert!(body.contains("https://askama.rs/"));
+            assert!(body.contains("Last updated:"));
+            assert!(!body.contains("rinja.toml"));
+            assert!(!body.contains("Rinja-Axum"));
+        }
     }
 
     app.cleanup_test_db().await.unwrap();
@@ -200,6 +215,9 @@ async fn seo_metadata_rss_and_sitemap_use_production_origin() {
         .await
         .unwrap();
     assert!(!rss_body.contains("Welcome to my website!"));
+    assert!(rss_body
+        .contains("How to use Askama and Axum with Astro for server-side dynamic data injection"));
+    assert!(!rss_body.to_ascii_lowercase().contains("rinja"));
 
     app.cleanup_test_db().await.unwrap();
 }

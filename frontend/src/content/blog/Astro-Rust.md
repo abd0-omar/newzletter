@@ -1,14 +1,18 @@
 ---
 title: 'Rust templates with Astro'
-description: 'How to use Rinja-Axum with Astro for server-side dynamic data injection'
+description: 'How to use Askama and Axum with Astro for server-side dynamic data injection'
 pubDate: 'Jun 8 2025'
+updatedDate: 'Dec 26 2026'
 heroImage: '../../assets/Astro x Rust.jpg'
 ---
-# Integrating Rust with Astro Using Rinja
+# Integrating Rust with Astro Using Askama
+
+> **Note:** This post originally used Rinja (`rinja_axum`), which has since merged back into Askama. The setup and code below have been updated to use Askama directly.
+
 This post is fully inspired by [go-templates-with-astro](https://www.wingravity.com/blog/go-templates-with-astro).
 
 
-We'll walk through how to inject data from Rust to [Astro](https://astro.build) with the help of [Rinja](https://rinja.readthedocs.io/) templating engine.
+We'll walk through how to inject data from Rust to [Astro](https://astro.build) with the help of the [Askama](https://askama.rs/) templating engine.
 
 ## Prerequisites
 
@@ -21,14 +25,14 @@ Initialize a new Rust project:
 ```bash
 cargo new astro-rust
 cd astro-rust
-cargo add axum rinja_axum tokio tower-http --features tower-http/fs,tokio/rt-multi-thread
+cargo add axum askama tokio tower-http --features tower-http/fs,tokio/rt-multi-thread,tokio/macros
 ```
 
-### Customizing Rinja Syntax
+### Customizing Askama Syntax
 
-To prevent conflicts between Rinja and Astro's syntax, we'll define some custom syntax.
+To prevent conflicts between Askama and Astro's syntax, we'll define some custom syntax.
 
-Create a `rinja.toml` file in the project root directory:
+Create an `askama.toml` file in the project root directory:
 
 ```toml
 [general]
@@ -47,13 +51,13 @@ comment_end = "#]]"
 block_start = "%%"
 block_end = "%%"
 
-# These custom delimiters are ver easy to forget.
-# Consider choosing more intuitive syntax if you plan on not checking this file every once and a while.
+# These custom delimiters are very easy to forget.
+# Consider choosing more intuitive syntax if you plan on not checking this file every once in a while.
 ```
 
 ### Rust Server
 
-Now we'll implement our Axum server using Rinja templates:
+Now we'll implement our Axum server using Askama templates:
 
 `src/main.rs`:
 
@@ -63,7 +67,7 @@ use axum::{
     response::{Html, IntoResponse},
     routing::get,
 };
-use rinja_axum::Template;
+use askama::Template;
 use tower_http::services::ServeDir;
 
 #[tokio::main]
