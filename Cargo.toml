@@ -73,3 +73,19 @@ fake = "4.0.0"
 rand = "0.9.0"
 claims = "0.8.0"
 wiremock = "0.6.3"
+
+# Cargo.toml
+[profile.dev-fast]
+inherits = "dev"
+# "line-tables-only" or 1 gives backtraces with file/line info without huge dwarf payloads.
+# For rust-analyzer checks alone, 0 is fastest:
+debug = 0
+
+# Strip symbols to reduce artifact sizes if running tests/binaries under this profile
+strip = "none"
+
+[profile.dev-fast.package."*"]
+# Compile third-party dependencies with optimization so they don't slow down your code at runtime,
+# but keep debug info off for them to compile faster.
+opt-level = 2
+debug = 0
